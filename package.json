@@ -18,7 +18,7 @@
 		"axios": "^1.22.0",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
-		"cookies-next": "^6.1.1",
+		"cookies-next": "^6.2.0",
 		"date-fns": "^4.4.0",
 		"geist": "^1.9.2",
 		"lucide-react": "^1.94.0",
